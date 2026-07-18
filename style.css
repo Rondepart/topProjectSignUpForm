@@ -58,3 +58,47 @@ body {
   font-family: system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
 }
 
+.main-content {
+    display: flex;
+}
+
+.signup-sidebar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 6rem;
+    background-image: url(sideBarBG.jpg);
+    height: 100vh;
+    width: 25vw;
+    background-size: cover;
+}
+
+.sidebar-banner {
+    display: flex;
+    width: 100%; 
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.45);
+}
+
+.sidebar-banner img {
+    height: auto;
+    width: 70px;
+}
+
+.sidebar-banner .banner-title {
+    font-size: 3rem;
+    color: white;
+}
+
+.sidebar-footer {
+    
+  margin-top: auto;
+}
+
+.sidebar-footer .footer-comment {
+    font-size: 0.8rem;
+    color: white;
+}
