@@ -30,42 +30,42 @@
                 </div>
             </div>
             <div class="form-section">
-                <h3>Fill the form</h3>
-                <form action="index.html" method="post" class="form-wrapper">    
+                <h3>Fill all the required form (*)</h3>
+                <form action="index.html" method="post" id="form-signup" class="form-wrapper">    
                     
                     <div class="form-group">
-                    <label for="first-name">First name:</label>
-                    <input type="text" id="first-name" name="userFirstName">
+                    <label for="first-name">*First name:</label>
+                    <input type="text" id="first-name" name="userFirstName" maxlength="50" required>
                     </div>
                     
                     <div class="form-group">
-                    <label for="last-name">Last name:</label>
-                    <input type="text" id="last-name" name="userLastName">
+                    <label for="last-name">*Last name:</label>
+                    <input type="text" id="last-name" name="userLastName" maxlength="35" required>
                     </div>
 
                     <div class="form-group">
-                    <label for="user-email">Email:</label>
-                    <input type="email" id="user-email" name="userEmail">
+                    <label for="user-email">*Email:</label>
+                    <input type="email" id="user-email" name="userEmail" placeholder="johndoe@example.com" maxlength="50" required>
                     </div>
 
                     <div class="form-group">
-                    <label for="user-phone-number">Phone number:</label>
-                    <input type="tel" id="user-phone-number" name="userPhoneNum">
+                    <label for="user-phone-number">*Phone number:</label>
+                    <input type="tel" id="user-phone-number" name="userPhoneNum" placeholder="+67 123 3591 124" maxlength="16" required>
                     </div>
 
                     <div class="form-group">
-                    <label for="user-password">Password:</label>
-                    <input type="password" id="user-password" name="userPassword">
+                    <label for="user-password">*Password:</label>
+                    <input type="password" id="user-password" name="userPassword" minlength="8" required>
                     </div>
 
                     <div class="form-group">
                     <label for="confirm-password">Confirm password:</label>
-                    <input type="password" id="confirm-password">
+                    <input type="password" id="confirm-password" required>
                     </div>
                 </form>
             </div>
             <div class="form-footer">
-
+                <button type="submit" form="form-signup">Submit</button>
             </div>
         </div>
     </div>
