@@ -102,7 +102,7 @@ body {
   color: white;
 }
 
-.form-header, .form-section {
+.form-header, .form-section, .form-footer {
   --outside-main-content-margin: 6rem;
   --inside-main-content-margin: 3rem;
   --next-to-item-content-margin: 2rem;
@@ -143,4 +143,14 @@ body {
 
 .form-group input {
   width: 15rem;
+}
+
+.form-footer > div{
+  margin-top: 1rem;
+  font-weight: 500;
+}
+
+.form-footer >div >span {
+  color: green;
+  font-weight: 700;
 }
