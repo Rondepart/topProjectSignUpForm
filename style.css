@@ -59,7 +59,7 @@ body {
 }
 
 .main-content {
-    display: flex;
+  display: flex;
 }
 
 .signup-sidebar {
@@ -102,11 +102,18 @@ body {
   color: white;
 }
 
+.form-header, .form-section {
+  --outside-main-content-margin: 6rem;
+  --inside-main-content-margin: 3rem;
+  --next-to-item-content-margin: 2rem;
+
+  margin-left: var(--next-to-item-content-margin);
+  margin-right: var(--inside-main-content-margin);
+  margin-bottom: var(--inside-main-content-margin);
+}
+
 .form-header {
-  margin-top: 6rem;
-  margin-left: 2rem;
-  margin-right: 3rem;
-  margin-bottom: 3rem;
+  margin-top: var(--outside-main-content-margin);
 }
 
 .form-header > div {
@@ -114,4 +121,29 @@ body {
   margin-bottom: 1rem;
   font-size: 1.5rem;
   font-weight: 650;
+}
+
+.form-section {
+}
+
+.form-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem 1rem;
+}
+
+.form-section > h3 {
+  margin-bottom: 1rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  flex: 0 0 calc(38% - 0.5rem);
+  gap: 0.1rem;
+}
+
+.form-group input {
+  width: 15rem;
 }
