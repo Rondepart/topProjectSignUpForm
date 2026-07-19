@@ -63,41 +63,55 @@ body {
 }
 
 .signup-sidebar {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    padding-top: 6rem;
-    background-image: url(images/sideBarBG.jpg);
-    height: 100vh;
-    width: 25vw;
-    background-size: cover;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 6rem;
+  background-image: url(images/sideBarBG.jpg);
+  height: 100vh;
+  width: 25vw;
+  background-size: cover;
 }
 
 .sidebar-banner {
-    display: flex;
-    width: 100%; 
-    justify-content: center;
-    align-items: center;
-    gap: 1rem;
-    padding: 20px;
-    background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  width: 100%; 
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.45);
 }
 
 .sidebar-banner img {
-    height: auto;
-    width: 70px;
+  height: auto;
+  width: 70px;
 }
 
 .sidebar-banner .banner-title {
-    font-size: 3rem;
-    color: white;
+  font-size: 3rem;
+  color: white;
 }
 
 .sidebar-footer {
-    margin-top: auto;
+  margin-top: auto;
 }
 
 .sidebar-footer .footer-comment {
-    font-size: 0.8rem;
-    color: white;
+  font-size: 0.8rem;
+  color: white;
+}
+
+.form-header {
+  margin-top: 6rem;
+  margin-left: 2rem;
+  margin-right: 3rem;
+  margin-bottom: 3rem;
+}
+
+.form-header > div {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+  font-weight: 650;
 }
