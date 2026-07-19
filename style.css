@@ -167,3 +167,12 @@ input:focus {
   color: green;
   font-weight: 700;
 }
+
+.form-footer > button {
+  background-color: green;
+  width: 8rem;
+  height: 2.2rem;
+  border-radius: 8px;
+  color: white;
+  font-weight: 650;
+}
