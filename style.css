@@ -145,6 +145,19 @@ body {
   width: 15rem;
 }
 
+input:user-valid {
+  border-color: blue;
+}
+
+input:user-invalid {
+  border-color: red;
+}
+
+input:focus {
+  box-shadow: 3px 3px 5px black;
+
+}
+
 .form-footer > div{
   margin-top: 1rem;
   font-weight: 500;
